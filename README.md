@@ -64,5 +64,124 @@ Wi-Fi 비밀번호, 연락처, URL을 QR 코드로 바꾸는 iOS 앱입니다.
 
 <br>
 
+### 코딩 기록
+
+<details>
+<summary>시간대, 요일, 언어별 기록 펼치기 (매일 자동 갱신)</summary>
+
+<br>
+
+<!--START_SECTION:waka-->
+![Code Time](http://img.shields.io/badge/Code%20Time-607%20hrs%2031%20mins-blue?style=flat)
+
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-169%20hrs%2020%20mins-blue?style=flat)
+
+![Profile Views](http://img.shields.io/badge/Profile%20Views-7-blue?style=flat)
+
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.25%20million%20lines%20of%20code-blue?style=flat)
+
+**🐱 My GitHub Data** 
+
+> 📦 229.5 kB Used in GitHub's Storage 
+ > 
+> 🏆 435 Contributions in the Year 2026
+ > 
+> 🚫 Not Opted to Hire
+ > 
+> 📜 14 Public Repositories 
+ > 
+> 🔑 25 Private Repositories 
+ > 
+**I'm a Night 🦉** 
+
+```text
+🌞 Morning                416 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.61 % 
+🌆 Daytime                799 commits         ███████░░░░░░░░░░░░░░░░░░   28.05 % 
+🌃 Evening                1254 commits        ███████████░░░░░░░░░░░░░░   44.03 % 
+🌙 Night                  379 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.31 % 
+```
+📅 **I'm Most Productive on Saturday** 
+
+```text
+Monday                   367 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.89 % 
+Tuesday                  319 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.20 % 
+Wednesday                376 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.20 % 
+Thursday                 431 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.13 % 
+Friday                   243 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.53 % 
+Saturday                 668 commits         ██████░░░░░░░░░░░░░░░░░░░   23.46 % 
+Sunday                   444 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.59 % 
+```
+
+
+📊 **This Week I Spent My Time On** 
+
+```text
+🕑︎ Time Zone: Asia/Seoul
+
+💬 Programming Languages: 
+Java                     3 hrs 36 mins       █████████░░░░░░░░░░░░░░░░   34.54 % 
+Markdown                 2 hrs 23 mins       ██████░░░░░░░░░░░░░░░░░░░   22.82 % 
+TypeScript               2 hrs 14 mins       █████░░░░░░░░░░░░░░░░░░░░   21.47 % 
+Swift                    1 hr 1 min          ██░░░░░░░░░░░░░░░░░░░░░░░   09.86 % 
+JavaScript               50 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.12 % 
+
+🔥 Editors: 
+Claude Code              8 hrs 35 mins       █████████████████████░░░░   82.31 % 
+IntelliJ IDEA            1 hr 50 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.69 % 
+
+🐱‍💻 Projects: 
+odolog                   10 hrs 22 mins      █████████████████████████   99.34 % 
+YETI-125                 4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.66 % 
+
+💻 Operating System: 
+Mac                      10 hrs 26 mins      █████████████████████████   100.00 % 
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+⏱ AI Coding Time: 9 hrs 20 mins (89.47%)
+
+✍️ 26,200 lines written by AI, 3 lines written by hand (99.99% AI-written)
+
+🔤 5,853,101 Input Tokens, 1,720,876 Output Tokens
+
+💵 $146.39 Estimated AI Cost This Week
+
+🧠 16 AI Sessions, 80 AI Prompts
+
+Opus                     26,699 lines        █████████████████████████   100.00 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 99.99% of written lines came from AI
+📚 Verbose Prompter — average 2,066 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
+🚀 High AI Trust — 0.01% of changed lines were hand-edited
+```
+
+**I Mostly Code in Java** 
+
+```text
+Java                     21 repos            █████████████░░░░░░░░░░░░   51.22 % 
+Dart                     7 repos             ████░░░░░░░░░░░░░░░░░░░░░   17.07 % 
+Swift                    3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.32 % 
+HTML                     3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.32 % 
+TypeScript               1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.44 % 
+```
+
+
+
+**Timeline**
+
+![Lines of Code chart](https://raw.githubusercontent.com/yvescobain/yvescobain/main/assets/bar_graph.png)
+
+
+ Last Updated on 22/12/2026 04:49:49 UTC
+<!--END_SECTION:waka-->
+
+</details>
+
+<br>
+
 우송대학교 컴퓨터공학 · 인천<br>
 백엔드 포지션과 사이드 프로젝트 협업 모두 열려 있습니다. **[sooinwithsound@gmail.com](mailto:sooinwithsound@gmail.com)**
