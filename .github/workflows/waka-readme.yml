@@ -28,4 +28,6 @@ jobs:
           SHOW_UPDATED_DATE: "true"       # 수정: "True" -> "true"
           SHOW_TOTAL_CODE_TIME: "true"    # 수정: "True" -> "true"
           # 제거: SHOW_LANGUAGE_CHART, SHOW_WEEKLY_COMMIT, SHOW_DAILY_COMMIT (유효하지 않은 입력값)
+          SHOW_AI_CODE_TIME: "false"
+          SHOW_AI_CODING: "false"
           COMMIT_BY_ME: "true"            # 수정: "True" -> "true"
