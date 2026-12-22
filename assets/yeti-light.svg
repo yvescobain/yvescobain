@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 334" width="840" height="334" role="img" aria-label="YETI-125. 방송 상태, 클립, 일정을 모아 보는 팬 아카이브. yeti-125.com 에서 운영 중">
+<title>YETI-125. 방송 상태, 클립, 일정을 모아 보는 팬 아카이브. yeti-125.com 에서 운영 중</title>
+<style>.live{animation:l 3.2s ease-in-out infinite}@keyframes l{0%,100%{opacity:1}50%{opacity:.62}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x=".5" y=".5" width="839" height="333" rx="24" fill="#f5f6f8" stroke="#d9dde4"/>
+<text x="54" y="86" font-family="-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="46" font-weight="700" letter-spacing="-1.6" fill="#14171c" text-anchor="start">YETI-125</text>
+<circle cx="776" cy="70" r="6" fill="#1f9d63"/>
+<text x="760" y="77" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="500" letter-spacing="0" fill="#4b535f" text-anchor="end">yeti-125.com</text>
+<text x="56" y="132" font-family="-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="24" font-weight="400" letter-spacing="-0.4" fill="#4b535f" text-anchor="start">방송 상태, 클립, 일정을 모아 보는 팬 아카이브</text>
+<path d="M56.0 280h92" stroke="#d9dde4" stroke-width="2"/>
+<text x="102.0" y="304" font-family="-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="17" font-weight="400" letter-spacing="0" fill="#6b7480" text-anchor="middle">월</text>
+<path d="M160.6 280h92" stroke="#d9dde4" stroke-width="2"/>
+<rect x="160.6" y="240" width="92" height="34" rx="8" fill="#d9dde4"/>
+<text x="206.6" y="304" font-family="-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="17" font-weight="400" letter-spacing="0" fill="#6b7480" text-anchor="middle">화</text>
+<path d="M265.2 280h92" stroke="#d9dde4" stroke-width="2"/>
+<text x="311.2" y="304" font-family="-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="17" font-weight="400" letter-spacing="0" fill="#6b7480" text-anchor="middle">수</text>
+<path d="M369.79999999999995 280h92" stroke="#d9dde4" stroke-width="2"/>
+<rect x="369.79999999999995" y="228" width="92" height="46" rx="8" fill="#d9dde4"/>
+<text x="415.79999999999995" y="304" font-family="-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="17" font-weight="400" letter-spacing="0" fill="#6b7480" text-anchor="middle">목</text>
+<path d="M474.4 280h92" stroke="#d9dde4" stroke-width="2"/>
+<rect class="live" x="474.4" y="216" width="92" height="58" rx="8" fill="#2f6bde"/>
+<text x="520.4" y="304" font-family="-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="17" font-weight="600" letter-spacing="0" fill="#14171c" text-anchor="middle">금</text>
+<path d="M579.0 280h92" stroke="#d9dde4" stroke-width="2"/>
+<rect x="579.0" y="246" width="92" height="28" rx="8" fill="#d9dde4"/>
+<text x="625.0" y="304" font-family="-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="17" font-weight="400" letter-spacing="0" fill="#6b7480" text-anchor="middle">토</text>
+<path d="M683.5999999999999 280h92" stroke="#d9dde4" stroke-width="2"/>
+<rect x="683.5999999999999" y="224" width="92" height="50" rx="8" fill="#d9dde4"/>
+<text x="729.5999999999999" y="304" font-family="-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="17" font-weight="400" letter-spacing="0" fill="#6b7480" text-anchor="middle">일</text>
+</svg>

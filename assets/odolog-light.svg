@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 334" width="840" height="334" role="img" aria-label="OdoLog. 정비와 주유를 적으면 다음 정비와 연비를 계산하는 앱. odolog.dev 에서 운영 중">
+<title>OdoLog. 정비와 주유를 적으면 다음 정비와 연비를 계산하는 앱. odolog.dev 에서 운영 중</title>
+<style>.needle{animation:n 4s ease-in-out infinite}@keyframes n{0%,100%{transform:translateX(0)}50%{transform:translateX(7px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x=".5" y=".5" width="839" height="333" rx="24" fill="#f5f6f8" stroke="#d9dde4"/>
+<text x="54" y="86" font-family="-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="46" font-weight="700" letter-spacing="-1.6" fill="#14171c" text-anchor="start">OdoLog</text>
+<circle cx="776" cy="70" r="6" fill="#1f9d63"/>
+<text x="760" y="77" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="500" letter-spacing="0" fill="#4b535f" text-anchor="end">odolog.dev</text>
+<text x="56" y="132" font-family="-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="24" font-weight="400" letter-spacing="-0.4" fill="#4b535f" text-anchor="start">정비와 주유를 적으면 다음 정비와 연비를 계산하는 앱</text>
+<path d="M56 268H250" stroke="#14171c" stroke-width="5" stroke-linecap="round"/>
+<path d="M250 268H784" stroke="#d9dde4" stroke-width="2"/>
+<path d="M296 268v8" stroke="#d9dde4" stroke-width="2"/>
+<path d="M342 268v8" stroke="#d9dde4" stroke-width="2"/>
+<path d="M388 268v8" stroke="#d9dde4" stroke-width="2"/>
+<path d="M434 268v8" stroke="#d9dde4" stroke-width="2"/>
+<path d="M480 268v8" stroke="#d9dde4" stroke-width="2"/>
+<path d="M526 268v8" stroke="#d9dde4" stroke-width="2"/>
+<path d="M572 268v8" stroke="#d9dde4" stroke-width="2"/>
+<path d="M618 268v8" stroke="#d9dde4" stroke-width="2"/>
+<path d="M664 268v8" stroke="#d9dde4" stroke-width="2"/>
+<path d="M710 268v8" stroke="#d9dde4" stroke-width="2"/>
+<path d="M756 268v8" stroke="#d9dde4" stroke-width="2"/>
+<path class="needle" d="M250 251v34" stroke="#14171c" stroke-width="4" stroke-linecap="round"/>
+<path d="M342 224V268" stroke="#6b7480" stroke-width="1.5"/>
+<circle cx="342" cy="268" r="7" fill="#f5f6f8" stroke="#14171c" stroke-width="2.5"/>
+<text x="352" y="238" font-family="-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="18" font-weight="500" letter-spacing="0" fill="#4b535f" text-anchor="start">엔진오일</text>
+<path d="M526 224V268" stroke="#6b7480" stroke-width="1.5"/>
+<circle cx="526" cy="268" r="7" fill="#f5f6f8" stroke="#14171c" stroke-width="2.5"/>
+<text x="536" y="238" font-family="-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="18" font-weight="500" letter-spacing="0" fill="#4b535f" text-anchor="start">타이어</text>
+<path d="M680 224V268" stroke="#6b7480" stroke-width="1.5"/>
+<circle cx="680" cy="268" r="7" fill="#f5f6f8" stroke="#14171c" stroke-width="2.5"/>
+<text x="690" y="238" font-family="-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="18" font-weight="500" letter-spacing="0" fill="#4b535f" text-anchor="start">배터리</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 410" width="840" height="410" role="img" aria-label="yvescobain, 백엔드 엔지니어. 만들고, 배포하고, 계속 운영합니다.">
+<title>yvescobain, 백엔드 엔지니어. 만들고, 배포하고, 계속 운영합니다.</title>
+<style>.go{animation:go 5.2s cubic-bezier(.6,0,.3,1) infinite}@keyframes go{0%,100%{transform:translateX(0)}45%,55%{transform:translateX(-712px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x=".5" y=".5" width="839" height="409" rx="24" fill="#f5f6f8" stroke="#d9dde4"/>
+<text x="56" y="78" font-family="-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="17" font-weight="600" letter-spacing="3.4" fill="#6b7480" text-anchor="start">BACKEND ENGINEER</text>
+<text x="52" y="160" font-family="-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="64" font-weight="700" letter-spacing="-3" fill="#14171c" text-anchor="start">만들고, 배포하고,</text>
+<text x="52" y="236" font-family="-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="64" font-weight="700" letter-spacing="-3" fill="#14171c" text-anchor="start">계속 운영합니다.</text>
+<path d="M64 338H776" stroke="#d9dde4" stroke-width="2"/>
+<circle cx="64" cy="338" r="7" fill="#f5f6f8" stroke="#14171c" stroke-width="2.5"/>
+<text x="56" y="376" font-family="-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="19" font-weight="500" letter-spacing="0" fill="#4b535f" text-anchor="start">Client</text>
+<circle cx="300" cy="338" r="7" fill="#f5f6f8" stroke="#14171c" stroke-width="2.5"/>
+<text x="300" y="376" font-family="-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="19" font-weight="500" letter-spacing="0" fill="#4b535f" text-anchor="middle">Nginx</text>
+<circle cx="536" cy="338" r="7" fill="#f5f6f8" stroke="#14171c" stroke-width="2.5"/>
+<text x="536" y="376" font-family="-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="19" font-weight="500" letter-spacing="0" fill="#4b535f" text-anchor="middle">Spring</text>
+<circle cx="776" cy="338" r="7" fill="#f5f6f8" stroke="#14171c" stroke-width="2.5"/>
+<text x="784" y="376" font-family="-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="19" font-weight="500" letter-spacing="0" fill="#4b535f" text-anchor="end">MariaDB</text>
+<circle class="go" cx="776" cy="338" r="5" fill="#2f6bde"/>
+</svg>
