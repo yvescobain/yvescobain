@@ -62,19 +62,19 @@ flowchart LR
 ## Coding Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-604%20hrs%2036%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-607%20hrs%2031%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-166%20hrs%2044%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-169%20hrs%2020%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-7-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.21%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.25%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 235.6 kB Used in GitHub's Storage 
+> 📦 229.5 kB Used in GitHub's Storage 
  > 
-> 🏆 412 Contributions in the Year 2026
+> 🏆 435 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -85,21 +85,21 @@ flowchart LR
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                392 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.05 % 
-🌆 Daytime                795 commits         ███████░░░░░░░░░░░░░░░░░░   28.48 % 
-🌃 Evening                1231 commits        ███████████░░░░░░░░░░░░░░   44.11 % 
-🌙 Night                  373 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.36 % 
+🌞 Morning                416 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.61 % 
+🌆 Daytime                799 commits         ███████░░░░░░░░░░░░░░░░░░   28.05 % 
+🌃 Evening                1254 commits        ███████████░░░░░░░░░░░░░░   44.03 % 
+🌙 Night                  379 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.31 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
 ```text
-Monday                   346 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.40 % 
-Tuesday                  285 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.21 % 
-Wednesday                376 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.47 % 
-Thursday                 431 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.44 % 
-Friday                   243 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.71 % 
-Saturday                 668 commits         ██████░░░░░░░░░░░░░░░░░░░   23.93 % 
-Sunday                   442 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.84 % 
+Monday                   367 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.89 % 
+Tuesday                  319 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.20 % 
+Wednesday                376 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.20 % 
+Thursday                 431 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.13 % 
+Friday                   243 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.53 % 
+Saturday                 668 commits         ██████░░░░░░░░░░░░░░░░░░░   23.46 % 
+Sunday                   444 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.59 % 
 ```
 
 
@@ -109,42 +109,43 @@ Sunday                   442 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Seoul
 
 💬 Programming Languages: 
-Java                     3 hrs 19 mins       ███████░░░░░░░░░░░░░░░░░░   29.92 % 
-Swift                    2 hrs 38 mins       ██████░░░░░░░░░░░░░░░░░░░   23.79 % 
-Markdown                 2 hrs 26 mins       ██████░░░░░░░░░░░░░░░░░░░   22.02 % 
-TypeScript               1 hr 53 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.99 % 
-Other                    23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.53 % 
+Java                     3 hrs 36 mins       █████████░░░░░░░░░░░░░░░░   34.54 % 
+Markdown                 2 hrs 23 mins       ██████░░░░░░░░░░░░░░░░░░░   22.82 % 
+TypeScript               2 hrs 14 mins       █████░░░░░░░░░░░░░░░░░░░░   21.47 % 
+Swift                    1 hr 1 min          ██░░░░░░░░░░░░░░░░░░░░░░░   09.86 % 
+JavaScript               50 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.12 % 
 
 🔥 Editors: 
-Claude Code              9 hrs 2 mins        ████████████████████░░░░░   81.42 % 
-IntelliJ IDEA            2 hrs 3 mins        █████░░░░░░░░░░░░░░░░░░░░   18.58 % 
+Claude Code              8 hrs 35 mins       █████████████████████░░░░   82.31 % 
+IntelliJ IDEA            1 hr 50 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.69 % 
 
 🐱‍💻 Projects: 
-odolog                   11 hrs 5 mins       █████████████████████████   100.00 % 
+odolog                   10 hrs 22 mins      █████████████████████████   99.34 % 
+YETI-125                 4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.66 % 
 
 💻 Operating System: 
-Mac                      11 hrs 5 mins       █████████████████████████   100.00 % 
+Mac                      10 hrs 26 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 9 hrs 57 mins (89.73%)
+⏱ AI Coding Time: 9 hrs 20 mins (89.47%)
 
-✍️ 32,321 lines written by AI, 3 lines written by hand (99.99% AI-written)
+✍️ 26,200 lines written by AI, 3 lines written by hand (99.99% AI-written)
 
-🔤 6,619,024 Input Tokens, 1,936,364 Output Tokens
+🔤 5,853,101 Input Tokens, 1,720,876 Output Tokens
 
-💵 $153.91 Estimated AI Cost This Week
+💵 $146.39 Estimated AI Cost This Week
 
-🧠 15 AI Sessions, 108 AI Prompts
+🧠 16 AI Sessions, 80 AI Prompts
 
-Opus                     32,985 lines        █████████████████████████   100.00 % 
+Opus                     26,699 lines        █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 99.99% of written lines came from AI
-📚 Verbose Prompter — average 1,725 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
+📚 Verbose Prompter — average 2,066 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
 🚀 High AI Trust — 0.01% of changed lines were hand-edited
 ```
 
@@ -165,7 +166,7 @@ TypeScript               1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/yvescobain/yvescobain/main/assets/bar_graph.png)
 
 
- Last Updated on 21/12/2026 03:04:32 UTC
+ Last Updated on 22/12/2026 04:49:49 UTC
 <!--END_SECTION:waka-->
 
 ---
