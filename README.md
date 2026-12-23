@@ -72,17 +72,17 @@ Wi-Fi 비밀번호, 연락처, URL을 QR 코드로 바꾸는 iOS 앱입니다.
 <br>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-607%20hrs%2031%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-611%20hrs%2056%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-7-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.25%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.26%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 229.5 kB Used in GitHub's Storage 
+> 📦 236.0 kB Used in GitHub's Storage 
  > 
-> 🏆 435 Contributions in the Year 2026
+> 🏆 463 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -93,21 +93,21 @@ Wi-Fi 비밀번호, 연락처, URL을 QR 코드로 바꾸는 iOS 앱입니다.
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                416 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.61 % 
-🌆 Daytime                799 commits         ███████░░░░░░░░░░░░░░░░░░   28.05 % 
-🌃 Evening                1254 commits        ███████████░░░░░░░░░░░░░░   44.03 % 
-🌙 Night                  379 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.31 % 
+🌞 Morning                416 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.46 % 
+🌆 Daytime                799 commits         ███████░░░░░░░░░░░░░░░░░░   27.78 % 
+🌃 Evening                1264 commits        ███████████░░░░░░░░░░░░░░   43.95 % 
+🌙 Night                  397 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.80 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
 ```text
-Monday                   367 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.89 % 
-Tuesday                  319 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.20 % 
-Wednesday                376 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.20 % 
-Thursday                 431 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.13 % 
-Friday                   243 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.53 % 
-Saturday                 668 commits         ██████░░░░░░░░░░░░░░░░░░░   23.46 % 
-Sunday                   444 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.59 % 
+Monday                   367 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.76 % 
+Tuesday                  329 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.44 % 
+Wednesday                394 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.70 % 
+Thursday                 431 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.99 % 
+Friday                   243 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.45 % 
+Saturday                 668 commits         ██████░░░░░░░░░░░░░░░░░░░   23.23 % 
+Sunday                   444 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.44 % 
 ```
 
 
@@ -117,32 +117,32 @@ Sunday                   444 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Seoul
 
 💬 Programming Languages: 
-Java                     3 hrs 36 mins       █████████░░░░░░░░░░░░░░░░   34.54 % 
-Markdown                 2 hrs 23 mins       ██████░░░░░░░░░░░░░░░░░░░   22.82 % 
-TypeScript               2 hrs 14 mins       █████░░░░░░░░░░░░░░░░░░░░   21.47 % 
-Swift                    1 hr 1 min          ██░░░░░░░░░░░░░░░░░░░░░░░   09.86 % 
-JavaScript               50 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.12 % 
+Java                     4 hrs 45 mins       ████████░░░░░░░░░░░░░░░░░   32.33 % 
+Markdown                 3 hrs 31 mins       ██████░░░░░░░░░░░░░░░░░░░   23.94 % 
+TypeScript               3 hrs 9 mins        █████░░░░░░░░░░░░░░░░░░░░   21.44 % 
+Swift                    1 hr 7 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.62 % 
+JavaScript               52 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.97 % 
 
 🔥 Editors: 
-Claude Code              8 hrs 35 mins       █████████████████████░░░░   82.31 % 
-IntelliJ IDEA            1 hr 50 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.69 % 
+Claude Code              11 hrs 56 mins      ████████████████████░░░░░   81.18 % 
+IntelliJ IDEA            2 hrs 46 mins       █████░░░░░░░░░░░░░░░░░░░░   18.82 % 
 
 🐱‍💻 Projects: 
-odolog                   10 hrs 22 mins      █████████████████████████   99.34 % 
-YETI-125                 4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.66 % 
+odolog                   14 hrs 38 mins      █████████████████████████   99.53 % 
+YETI-125                 4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.47 % 
 
 💻 Operating System: 
-Mac                      10 hrs 26 mins      █████████████████████████   100.00 % 
+Mac                      14 hrs 43 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Java** 
 
 ```text
-Java                     21 repos            █████████████░░░░░░░░░░░░   51.22 % 
-Dart                     7 repos             ████░░░░░░░░░░░░░░░░░░░░░   17.07 % 
-Swift                    3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.32 % 
-HTML                     3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.32 % 
-TypeScript               1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.44 % 
+Java                     21 repos            ████████████░░░░░░░░░░░░░   50.00 % 
+Dart                     7 repos             ████░░░░░░░░░░░░░░░░░░░░░   16.67 % 
+Swift                    3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.14 % 
+HTML                     3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.14 % 
+TypeScript               1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.38 % 
 ```
 
 
@@ -152,7 +152,7 @@ TypeScript               1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/yvescobain/yvescobain/main/assets/bar_graph.png)
 
 
- Last Updated on 22/12/2026 04:49:49 UTC
+ Last Updated on 23/12/2026 03:59:34 UTC
 <!--END_SECTION:waka-->
 
 </details>
